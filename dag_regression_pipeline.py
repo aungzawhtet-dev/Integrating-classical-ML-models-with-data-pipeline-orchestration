@@ -100,7 +100,7 @@ with DAG(
         # [Current behavior] Send alert email but allow downstream tasks to continue
         if r2 < 0.80:
             send_email(
-                to="aungzawhtet.ec@gmail.com",
+                to="xxxxx@gmail.com",
                 subject="[Airflow Alert] Regression Model Quality Gate Warning",
                 html_content=f"""
                     <h3>Regression Pipeline — Quality Gate Warning</h3>

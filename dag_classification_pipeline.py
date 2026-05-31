@@ -100,7 +100,7 @@ with DAG(
         # [Current behavior] Send alert email but allow downstream tasks to continue
         if accuracy < 0.80:
             send_email(
-                to="aungzawhtet.ec@gmail.com",
+                to="xxxxx@gmail.com",
                 subject="[Airflow Alert] Churn Model Quality Gate Warning",
                 html_content=f"""
                     <h3>Classification Pipeline — Quality Gate Warning</h3>

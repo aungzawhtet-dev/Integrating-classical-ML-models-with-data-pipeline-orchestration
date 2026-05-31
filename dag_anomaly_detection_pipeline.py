@@ -100,7 +100,7 @@ with DAG(
         # [Current behavior] Send alert email but allow downstream tasks to continue
         if anomaly_rate > 10.0:
             send_email(
-                to="aungzawhtet.ec@gmail.com",
+                to="xxxxx@gmail.com",
                 subject="[Airflow Alert] Anomaly Detection — High Anomaly Rate Warning",
                 html_content=f"""
                     <h3>Anomaly Detection Pipeline — Quality Gate Warning</h3>
